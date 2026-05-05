@@ -77,7 +77,12 @@ void decompress_string(char *comp_str, char *decomp_str, int space_count[]){
 
 void compress_decompress_string(){
 
-    char input_str[1000] = "Imperial Palace. Rome.   Attention   Julius Caesar. Dear  Caesar, we have the   clarification you   requested. Details   to follow   by courier. Meanwhile   stay clear of Brutus.";
+//    char input_str[1000] = "Imperial Palace. Rome.   Attention   Julius Caesar. Dear  Caesar, we have the   clarification you   requested. Details   to follow   by courier. Meanwhile   stay clear of Brutus.";
+    char input_str[1000];
+
+    printf("Enter input string : ");
+    fgets(input_str, 1000, stdin);
+
     char comp_str[1000] = "";
     char decomp_str[1000] = "";
     int space_count[100];

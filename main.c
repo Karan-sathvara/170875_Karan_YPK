@@ -29,6 +29,17 @@ int main() {
 #elif CHAPTER == 3 && TASK == 5
     encrypt_decrypt_string();
 
+/* --------- Chapter 4  --------- */
+
+#elif CHAPTER == 4 && TASK == 1
+    chapter_4_task1();
+
+#elif CHAPTER == 4 && TASK == 2
+    chapter_4_task2();
+
+#elif CHAPTER == 4 && TASK == 3
+    chapter_4_task3();
+
 
 #endif
 

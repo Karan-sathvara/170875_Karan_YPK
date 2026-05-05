@@ -17,11 +17,11 @@
 * Created       : 19-03-2026
 */
 
-void arrange_alphabetical(char *names[]){
+void arrange_alphabetical(char *names[], int8_t size){
 
     char *temp;
-    for(int8_t i=0; i<7; i++){
-	for(int8_t j=i+1; j<7; j++){
+    for(int8_t i=0; i<size; i++){
+	for(int8_t j=i+1; j<size; j++){
 	    if((strcmp(names[i], names[j]))>0){
 		temp = names[i];
 		names[i] = names[j];
@@ -29,7 +29,7 @@ void arrange_alphabetical(char *names[]){
 	    }
 	}
     }
-    for(int8_t i=0; i<7; i++){
+    for(int8_t i=0; i<size; i++){
 	printf("%s", names[i]);
 	printf("\n");
     }
@@ -51,10 +51,13 @@ void arrange_in_alphabetical_order(){
 	"kishore",
 	"rahul",
 	"amolkumar",
-	"hemant"
+	"hemant",
+	"Karan"
     };
 
-    arrange_alphabetical(names);
+    int8_t size = sizeof(names)/sizeof(names[0]);
+
+    arrange_alphabetical(names, size);
 }
 
-
+// dynamic indexing

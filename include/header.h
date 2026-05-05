@@ -22,5 +22,12 @@ void compress_decompress_string();
 
 void encrypt_decrypt_string();
 
+/*------- Chapter 4 -------*/
+
+void chapter_4_task1();
+
+void chapter_4_task2();
+
+void chapter_4_task3();
 
 #endif

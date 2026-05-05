@@ -22,35 +22,26 @@
 * Created       : 19-03-2026
 */
 
-void *xstrstr(char *string1, char *string2){
+void *xstrstr(char *str1, char *str2) {
 
-    int8_t count = 0;
-    int8_t state = 0;
-    char *start = string1;
+    char *ptr1, *ptr2;
 
-    while(*string1 != '\0'){
-	if(*string1 == *string2){
-	    start = string1;
-	    while(*string1 == *string2 && *string2 != '\0'){
-		string1++;
-		string2++;
-		count++;
-		state = 1;
-	    }
-	    if(*string2 != '\0'){
-		state = 0;
-	        while(count > 0){
-			string2--;
-			count--;
-		}
-		string1 = start;
-	    }
-	    if(state == 1){
-		return start;
-	    }
-	}
-    string1++;
+    while (*str1 != '\0') {
+        ptr1 = str1;
+        ptr2 = str2;
+
+        while (*ptr1 != '\0' && *ptr2 != '\0' && *ptr1 == *ptr2) {
+            ptr1++;
+            ptr2++;
+        }
+
+        if (*ptr2 == '\0') {
+            return str1;
+        }
+
+        str1++;
     }
+
     return NULL;
 }
 

@@ -21,12 +21,12 @@
 
 char *xstrchr (char *string, char ch){
 
-char *original = string;
+//char *original = string;
 int8_t count=0;
 
     while(*string != '\0'){
 	if (*string == ch){
-	    printf("character %c is found at index %d in string %s\n", ch, count, original);
+	    printf("character %c is found at index %d in string %s\n", ch, count, string);
 	}
 	count++;
 	string++;
